@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "updated": "2026-10-22",
+  "updated": "2026-11-12",
   "notice": "",
   "note": "CathayHome 等启动器据此判断本地软件是否需要更新。本文件只放数据，不放界面文案；GitHub README 不引用本文件里的任何网盘链接。",
   "_字段说明": {
@@ -82,12 +82,12 @@
       "download_url": "https://pan.baidu.com/s/1gKLBJKiro8dMKuRJHrqVjg?pwd=2026"
     },
     "shelf": {
-      "latest": "0.5.2",
+      "latest": "0.5.8",
       "enabled": true,
       "update_type": "feature",
       "skip_harm": "",
       "releases_url": "https://github.com/zzhjim02/CathayShelf/releases/latest",
-      "download_url": "https://pan.baidu.com/s/1JvtAnHf9hMOrXHxhlXYhiw?pwd=2026",
+      "download_url": "https://pan.baidu.com/s/1jCpYJG3ftJownRcDnCpQRg?pwd=u7zq",
       "gitee_url": "https://gitee.com/zzhjim/CathayShelf"
     },
     "hub": {
