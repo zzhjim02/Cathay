@@ -34,7 +34,7 @@
 | ① | 想找一本书，不知道去哪儿下 | **[🔍 CathayFinder](https://github.com/zzhjim02/CathayFinder)** —— 11 个渠道一起搜 | [📥 Releases](https://github.com/zzhjim02/CathayFinder/releases/latest) |
 | ② | 下下来是压缩包 / 一堆 `.pdg`，打不开 | **[🧩 CathayPDG](https://github.com/zzhjim02/CathayPDG)** —— 超星读秀压缩包转 PDF | [📥 Releases](https://github.com/zzhjim02/CathayPDG/releases/latest) · [📦 网盘 v0.2.0](https://pan.baidu.com/s/1Il3JusvDwgK-4zpT_zyt6g?pwd=2026) |
 | ③ | 翻开是一页页**影印图片**，字选不中、复制不出来 | **[🔤 CathayOCR](https://github.com/zzhjim02/CathayOCR)** —— 让电脑看图认字 | [📥 Releases](https://github.com/zzhjim02/CathayOCR/releases/latest) · [📦 网盘 v1.3.5（Lite+Pro）](https://pan.baidu.com/s/11fTzJ5dDr35ZtarMWOOU0Q?pwd=2026) |
-| ④ | 书攒了几百本，文件名乱、摆放乱 | **[📚 CathayShelf](https://github.com/zzhjim02/CathayShelf)** —— 批量建档归位、规范命名 | [📥 Releases](https://github.com/zzhjim02/CathayShelf/releases/latest) · [📦 网盘 v0.5.2](https://pan.baidu.com/s/1JvtAnHf9hMOrXHxhlXYhiw?pwd=2026) |
+| ④ | 书攒了几百本，文件名乱、摆放乱 | **[📚 CathayShelf](https://github.com/zzhjim02/CathayShelf)** —— 批量建档归位、规范命名 | [📥 Releases](https://github.com/zzhjim02/CathayShelf/releases/latest) · [📦 网盘 v0.5.8](https://pan.baidu.com/s/1jCpYJG3ftJownRcDnCpQRg?pwd=u7zq) |
 | ⑤ | 书太多了，想一秒搜到某句话 | **[🏛️ CathayHub](https://github.com/zzhjim02/CathayHub)** —— 索引 · 检索 · 阅读 · 摘录 | [📦 仓库页](https://github.com/zzhjim02/CathayHub) |
 
 > 🔧 **专项小工具**（碰上特定问题才用，用得少）
@@ -73,7 +73,7 @@
 ## ⭐ 主力软件（五个）
 
 > 📥 **两条路都能下**：各软件自己的 **Releases 页面**（旧版本都在那儿），以及**百度网盘**（密码 `2026`）—— 最新版安装包在里面，**程序 + 数据库 + 源码打包在一起**：
-> [CathayShelf v0.5.2](https://pan.baidu.com/s/1JvtAnHf9hMOrXHxhlXYhiw?pwd=2026) · [CathayPDG v0.2.0](https://pan.baidu.com/s/1Il3JusvDwgK-4zpT_zyt6g?pwd=2026) · [CathayDir v0.1.1](https://pan.baidu.com/s/1aU40yVsfcuvBp95bjqbDIg?pwd=2026) · [CathayFinder v1.2.2](https://pan.baidu.com/s/1X52nnMLemhZ93S3m2AT9nA?pwd=2026) ·
+> [CathayShelf v0.5.8](https://pan.baidu.com/s/1jCpYJG3ftJownRcDnCpQRg?pwd=u7zq) · [CathayPDG v0.2.0](https://pan.baidu.com/s/1Il3JusvDwgK-4zpT_zyt6g?pwd=2026) · [CathayDir v0.1.1](https://pan.baidu.com/s/1aU40yVsfcuvBp95bjqbDIg?pwd=2026) · [CathayFinder v1.2.2](https://pan.baidu.com/s/1X52nnMLemhZ93S3m2AT9nA?pwd=2026) ·
 > [CathayOCR v1.3.5（Lite+Pro）](https://pan.baidu.com/s/11fTzJ5dDr35ZtarMWOOU0Q?pwd=2026) · [CathayRepair v1.0.0](https://pan.baidu.com/s/18lzLknW_NIwzvGSM8iN8NQ?pwd=2026) · [CathayRestore v1.0.0](https://pan.baidu.com/s/18lzLknW_NIwzvGSM8iN8NQ?pwd=2026) · [CathayExtract v1.2.3](https://pan.baidu.com/s/18lzLknW_NIwzvGSM8iN8NQ?pwd=2026)
 
 ### [① 🔍 CathayFinder](https://github.com/zzhjim02/CathayFinder) —— 找书
@@ -171,12 +171,20 @@ OCR 引擎本身就很大，个别版本 GitHub 放不下 —— Releases 页面
 > 几百本书乱糟糟？批量建档归位、规范命名、繁简转换。
 
 - 🗄️ **批量著录**：按书名 / 作者 / 出版社把书归到规范的目录里
+- 🧩 **三个数据源，先判合理性再采用**：版权页原文 → CathayFinder 书目库 → 上级文件夹名。
+  「新建文件夹」「下载」「桌面」这类弱夹名，以及「…（全72册）」这类丛书夹名，**不拿来查库**
+  （否则 13 个分册会全被补成同一本书）
+- 🎯 **没有 SSID 也能查**：文件名只剩 `1.pdf` / 一串编号时，退一步用上级文件夹名里的书名去查
 - 🏷️ **规范命名**：文件名统一成好认的格式
 - ✍️ **责任方式不叠字**：「李昉编注」不会被写成「李昉编注著」（认得编注 / 编辑 / 辑 / 校释 / 编写等 29 种写法）
 - 🔢 **编号补名**：只有书库编号的文件（`15458752_OCR.pdf`）可批量补成 `书名_作者名_原名`，著录后弹表勾选、不勾选就不动
 - 🧷 **夹名一定合法**：夹名里的 `:` `/` 等 Windows 非法字符自动转全角 —— 以前书名带全角冒号（`西藏通史：元代卷`）会让整批书一个文件夹都建不出来
 - 👤 **著者不怕生僻姓**：少数民族人名（`丹珠昂奔著`）不再因为姓氏不在百家姓表被丢掉；`中国科学院考古研究所编著` 这类单位作者也不会被切成「所编 + 著」
-- 🧭 **每条值查得到来源**：双击看详情，版权页原文与 [CathayFinder](https://github.com/zzhjim02/CathayFinder) 书目数据并排，每个字段标出它来自 CIP / 版权页 / 文件名 / 书目库，冲突时黄底提醒
+- 🧭 **每条值查得到来源**：双击看详情，版权页原文与书目库数据并排，每个字段标出来源；
+  每个字段还能**换源**（0 个候选只显示灰字，1 个候选变按钮一键填入，多个才出下拉）
+- 🏛️ **港澳台出版社认得准**：出版社—出版地词典 **289 条**（台北 51 / 香港 35 / 澳门 12），
+  台湾社一律登记全称并配别名，繁体版权页 `臺灣商務印書館` 不会再被当成北京的商务印书馆
+- ⚡ **启动 1 秒**：单文件首次运行展开到 exe 旁边，之后不再解包（旧版每次启动解包两遍，要 12 秒）
 - 🔄 **改了设置自动重扫**：切换繁简方向 / 模式 / 后缀后列表自动重算，应用前再校验一次，不会拿过期结论执行
 - 🔁 **繁简转换**：港台繁体书统一成简体（编码规范化一起做了）；「强制繁转简」只对 `_…FOCR` 结尾生效，`_…OCR` 与 `_【繁转简】` 一律不动
 - 📦 支持批量，一次处理整个书库
