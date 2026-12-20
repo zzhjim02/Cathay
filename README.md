@@ -47,6 +47,8 @@
 | 一堆 PDF 摆在面前，想知道各自是**横排还是竖排** | [🧭 CathayDir](https://github.com/zzhjim02/CathayDir) —— 每 10 页抽一页批量判，能存 CSV / 分三个柜 | [📥 Releases](https://github.com/zzhjim02/CathayDir/releases/latest) · [📦 网盘 v0.1.1](https://pan.baidu.com/s/1aU40yVsfcuvBp95bjqbDIg?pwd=2026) |
 | 手头是**满文文献 / 满汉合璧档案** | [🧪 CathayOCR 满文专版](https://github.com/zzhjim02/CathayOCR-ManChu)（**测试版 v0.3.0**）—— 基于 HKUST manchu.ai 的 Manchu OCR Lite 引擎，出满文原文、穆麟德转写与双层 PDF，可混排识别汉文/英文 | [📥 Releases](https://github.com/zzhjim02/CathayOCR-ManChu/releases/tag/v0.3.0) · [📦 网盘](https://pan.baidu.com/s/1XDGer1m68hu3I7qHtLeRHA?pwd=9kzm)（提取码 `9kzm`） |
 
+<a id="manchu"></a>
+
 > 🧪 **满文文献专用（测试版）**：[CathayOCR 满文专版](https://github.com/zzhjim02/CathayOCR-ManChu) v0.3.0 是 CathayOCR 的衍生专版，核心识别能力来自 **香港科技大学数字人文倡议（HKUST DHI）manchu.ai / Manchu OCR Lite** 原作者（Prof. Michael Yan Hon Chung、Donghyeok Choi 等）公开的模型，离线运行、不联网；可选「混合处理模式」识别与满文混排的汉文/英文。**目前为测试版，仅供个人研究 / 教学试用**，模型授权状态与致谢见[该仓库](https://github.com/zzhjim02/CathayOCR-ManChu)。备用下载：[百度网盘](https://pan.baidu.com/s/1XDGer1m68hu3I7qHtLeRHA?pwd=9kzm)（提取码 `9kzm`）。
 
 ---
@@ -153,7 +155,7 @@ GitHub 单文件上限 2 GB 放不下 → **数据库走网盘**（Releases 页�
 - 🀄 **中文识别优化**：对竖排、繁体、古籍版面有专门处理
 - 📄 **输出可选**：能直接出双层 PDF，也能只出 TXT
 - ⚖️ 有 Pro（专业版）/ Lite（轻量版）等规格，按需选；当前版本：**v1.3.5 稳定版**（旧版 v1.2.4 仍可下载）
-- 🧪 **满文 / 满汉合璧档案请走 [CathayOCR 满文专版](https://github.com/zzhjim02/CathayOCR-ManChu)（测试版 v0.3.0）** —— 常规版不识别满文；专版基于 HKUST manchu.ai 引擎，出满文原文 + 穆麟德转写 + 双层 PDF，还能混排识别汉文/英文（[📥 下载](https://github.com/zzhjim02/CathayOCR-ManChu/releases/tag/v0.3.0) · [📦 网盘](https://pan.baidu.com/s/1XDGer1m68hu3I7qHtLeRHA?pwd=9kzm) 提取码 `9kzm`）
+- 🧪 **满文 / 满汉合璧档案**请看 [满文专版（测试版）](#manchu)（本页「卡在哪一步」一节有说明和下载）
 
 <details>
 <summary>⚠️ 体积较大，可能要走网盘</summary>
