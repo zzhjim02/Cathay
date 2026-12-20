@@ -45,9 +45,9 @@
 | 想把字「印」回 PDF（做成双层） | [📑 CathayRestore](https://github.com/zzhjim02/CathayRestore) —— 图还是原图，底下多一层字 | [📥 Releases](https://github.com/zzhjim02/CathayRestore/releases/latest) · [📦 网盘 v1.0.0](https://pan.baidu.com/s/18lzLknW_NIwzvGSM8iN8NQ?pwd=2026) |
 | 想把 PDF 里的字**整批导出**成 TXT | [📤 CathayExtract](https://github.com/zzhjim02/CathayExtract) —— 文字层导出文本文件 | [📥 Releases](https://github.com/zzhjim02/CathayExtract/releases/latest) · [📦 网盘 v1.2.3](https://pan.baidu.com/s/18lzLknW_NIwzvGSM8iN8NQ?pwd=2026) |
 | 一堆 PDF 摆在面前，想知道各自是**横排还是竖排** | [🧭 CathayDir](https://github.com/zzhjim02/CathayDir) —— 每 10 页抽一页批量判，能存 CSV / 分三个柜 | [📥 Releases](https://github.com/zzhjim02/CathayDir/releases/latest) · [📦 网盘 v0.1.1](https://pan.baidu.com/s/1aU40yVsfcuvBp95bjqbDIg?pwd=2026) |
-| 手头是**满文文献 / 满汉合璧档案** | [🧪 CathayOCR 满文专版](https://github.com/zzhjim02/CathayOCR-ManChu)（**测试版 v0.3.0**）—— 基于 HKUST manchu.ai 的 Manchu OCR Lite 引擎，出满文原文、穆麟德转写与双层 PDF，可混排识别汉文/英文 | [📥 Releases](https://github.com/zzhjim02/CathayOCR-ManChu/releases/tag/v0.3.0) |
+| 手头是**满文文献 / 满汉合璧档案** | [🧪 CathayOCR 满文专版](https://github.com/zzhjim02/CathayOCR-ManChu)（**测试版 v0.3.0**）—— 基于 HKUST manchu.ai 的 Manchu OCR Lite 引擎，出满文原文、穆麟德转写与双层 PDF，可混排识别汉文/英文 | [📥 Releases](https://github.com/zzhjim02/CathayOCR-ManChu/releases/tag/v0.3.0) · [📦 网盘](https://pan.baidu.com/s/1XDGer1m68hu3I7qHtLeRHA?pwd=9kzm)（提取码 `9kzm`） |
 
-> 🧪 **满文文献专用（测试版）**：[CathayOCR 满文专版](https://github.com/zzhjim02/CathayOCR-ManChu) v0.3.0 是 CathayOCR 的衍生专版，核心识别能力来自 **香港科技大学数字人文倡议（HKUST DHI）manchu.ai / Manchu OCR Lite** 原作者（Prof. Michael Yan Hon Chung、Donghyeok Choi 等）公开的模型，离线运行、不联网；可选「混合处理模式」识别与满文混排的汉文/英文。**目前为测试版，仅供个人研究 / 教学试用**，模型授权状态与致谢见[该仓库](https://github.com/zzhjim02/CathayOCR-ManChu)。
+> 🧪 **满文文献专用（测试版）**：[CathayOCR 满文专版](https://github.com/zzhjim02/CathayOCR-ManChu) v0.3.0 是 CathayOCR 的衍生专版，核心识别能力来自 **香港科技大学数字人文倡议（HKUST DHI）manchu.ai / Manchu OCR Lite** 原作者（Prof. Michael Yan Hon Chung、Donghyeok Choi 等）公开的模型，离线运行、不联网；可选「混合处理模式」识别与满文混排的汉文/英文。**目前为测试版，仅供个人研究 / 教学试用**，模型授权状态与致谢见[该仓库](https://github.com/zzhjim02/CathayOCR-ManChu)。备用下载：[百度网盘](https://pan.baidu.com/s/1XDGer1m68hu3I7qHtLeRHA?pwd=9kzm)（提取码 `9kzm`）。
 
 ---
 
