@@ -45,6 +45,9 @@
 | 想把字「印」回 PDF（做成双层） | [📑 CathayRestore](https://github.com/zzhjim02/CathayRestore) —— 图还是原图，底下多一层字 | [📥 Releases](https://github.com/zzhjim02/CathayRestore/releases/latest) · [📦 网盘 v1.0.0](https://pan.baidu.com/s/18lzLknW_NIwzvGSM8iN8NQ?pwd=2026) |
 | 想把 PDF 里的字**整批导出**成 TXT | [📤 CathayExtract](https://github.com/zzhjim02/CathayExtract) —— 文字层导出文本文件 | [📥 Releases](https://github.com/zzhjim02/CathayExtract/releases/latest) · [📦 网盘 v1.2.3](https://pan.baidu.com/s/18lzLknW_NIwzvGSM8iN8NQ?pwd=2026) |
 | 一堆 PDF 摆在面前，想知道各自是**横排还是竖排** | [🧭 CathayDir](https://github.com/zzhjim02/CathayDir) —— 每 10 页抽一页批量判，能存 CSV / 分三个柜 | [📥 Releases](https://github.com/zzhjim02/CathayDir/releases/latest) · [📦 网盘 v0.1.1](https://pan.baidu.com/s/1aU40yVsfcuvBp95bjqbDIg?pwd=2026) |
+| 手头是**满文文献 / 满汉合璧档案** | [🧪 CathayOCR 满文专版](https://github.com/zzhjim02/CathayOCR-ManChu)（**测试版 v0.3.0**）—— 基于 HKUST manchu.ai 的 Manchu OCR Lite 引擎，出满文原文、穆麟德转写与双层 PDF，可混排识别汉文/英文 | [📥 Releases](https://github.com/zzhjim02/CathayOCR-ManChu/releases/tag/v0.3.0) |
+
+> 🧪 **满文文献专用（测试版）**：[CathayOCR 满文专版](https://github.com/zzhjim02/CathayOCR-ManChu) v0.3.0 是 CathayOCR 的衍生专版，核心识别能力来自 **香港科技大学数字人文倡议（HKUST DHI）manchu.ai / Manchu OCR Lite** 原作者（Prof. Michael Yan Hon Chung、Donghyeok Choi 等）公开的模型，离线运行、不联网；可选「混合处理模式」识别与满文混排的汉文/英文。**目前为测试版，仅供个人研究 / 教学试用**，模型授权状态与致谢见[该仓库](https://github.com/zzhjim02/CathayOCR-ManChu)。
 
 ---
 
@@ -149,7 +152,7 @@ GitHub 单文件上限 2 GB 放不下 → **数据库走网盘**（Releases 页�
 - 📚 **批量处理**：扔进去一整个文件夹，然后去泡茶
 - 🀄 **中文识别优化**：对竖排、繁体、古籍版面有专门处理
 - 📄 **输出可选**：能直接出双层 PDF，也能只出 TXT
-- ⚖️ 有 Pro（专业版）/ Lite（轻量版）等规格，按需选；当前版本：**v1.3.5 稳定版**（旧版 v1.2.4 仍可下载）
+- ⚖️ 有 Pro（专业版）/ Lite（轻量版）等规格，按需选；当前版本：**v1.3.5 测试版（公开测试）**，稳定版仍为 v1.2.4（仍可下载）
 
 <details>
 <summary>⚠️ 体积较大，可能要走网盘</summary>
@@ -231,7 +234,7 @@ OCR 引擎本身就很大，个别版本 GitHub 放不下 —— Releases 页面
 ## 🔧 专项小工具
 
 <details>
-<summary><b>展开看四个专项小工具（碰上特定问题才用，用得少）</b></summary>
+<summary><b>展开看专项小工具（碰上特定问题才用，用得少）</b></summary>
 
 ### [🩺 CathayRepair](https://github.com/zzhjim02/CathayRepair) —— 修复
 
@@ -316,6 +319,7 @@ OCR 引擎本身就很大，个别版本 GitHub 放不下 —— Releases 页面
 | 还没有书，不知道去哪儿找 | ⭐ [CathayFinder](https://github.com/zzhjim02/CathayFinder) |
 | 有书，但是压缩包 / `.pdg` 打不开 | ⭐ [CathayPDG](https://github.com/zzhjim02/CathayPDG) |
 | 能打开，但翻开是影印图片，**字复制不出来** | ⭐ [CathayOCR](https://github.com/zzhjim02/CathayOCR)（**这一步不补上，后面几步都使不上**） |
+| 书是**满文 / 满汉合璧**档案 | 🧪 [CathayOCR 满文专版](https://github.com/zzhjim02/CathayOCR-ManChu)（**测试版**，仅供研究试用） |
 | 能复制文字了，书太多要整理归档 | ⭐ [CathayShelf](https://github.com/zzhjim02/CathayShelf) |
 | 都整理好了，想一秒搜到某句话 | ⭐ [CathayHub](https://github.com/zzhjim02/CathayHub) |
 
