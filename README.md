@@ -153,6 +153,7 @@ GitHub 单文件上限 2 GB 放不下 → **数据库走网盘**（Releases 页�
 - 🀄 **中文识别优化**：对竖排、繁体、古籍版面有专门处理
 - 📄 **输出可选**：能直接出双层 PDF，也能只出 TXT
 - ⚖️ 有 Pro（专业版）/ Lite（轻量版）等规格，按需选；当前版本：**v1.3.5 稳定版**（旧版 v1.2.4 仍可下载）
+- 🧪 **满文 / 满汉合璧档案请走 [CathayOCR 满文专版](https://github.com/zzhjim02/CathayOCR-ManChu)（测试版 v0.3.0）** —— 常规版不识别满文；专版基于 HKUST manchu.ai 引擎，出满文原文 + 穆麟德转写 + 双层 PDF，还能混排识别汉文/英文（[📥 下载](https://github.com/zzhjim02/CathayOCR-ManChu/releases/tag/v0.3.0) · [📦 网盘](https://pan.baidu.com/s/1XDGer1m68hu3I7qHtLeRHA?pwd=9kzm) 提取码 `9kzm`）
 
 <details>
 <summary>⚠️ 体积较大，可能要走网盘</summary>
