@@ -33,7 +33,7 @@
 |:--:|---|---|:--:|
 | ① | 想找一本书，不知道去哪儿下 | **[🔍 CathayFinder](https://github.com/zzhjim02/CathayFinder)** —— 11 个渠道一起搜 | [📥 Releases](https://github.com/zzhjim02/CathayFinder/releases/latest) |
 | ② | 下下来是压缩包 / 一堆 `.pdg`，打不开 | **[🧩 CathayPDG](https://github.com/zzhjim02/CathayPDG)** —— 超星读秀压缩包转 PDF | [📥 Releases](https://github.com/zzhjim02/CathayPDG/releases/latest) · [📦 网盘 v0.2.0](https://pan.baidu.com/s/1Il3JusvDwgK-4zpT_zyt6g?pwd=2026) |
-| ③ | 翻开是一页页**影印图片**，字选不中、复制不出来 | **[🔤 CathayOCR](https://github.com/zzhjim02/CathayOCR)** —— 让电脑看图认字 | [📥 Releases](https://github.com/zzhjim02/CathayOCR/releases/latest) · [📦 网盘 v1.3.5（Lite+Pro）](https://pan.baidu.com/s/11fTzJ5dDr35ZtarMWOOU0Q?pwd=2026) |
+| ③ | 翻开是一页页**影印图片**，字选不中、复制不出来 | **[🔤 CathayOCR](https://github.com/zzhjim02/CathayOCR)** —— 让电脑看图认字 | [📥 Lite v1.3.5](https://github.com/zzhjim02/CathayOCR/releases/tag/v1.3.5) · Pro v1.4.1（链接待补） |
 | ④ | 书攒了几百本，文件名乱、摆放乱 | **[📚 CathayShelf](https://github.com/zzhjim02/CathayShelf)** —— 批量建档归位、规范命名 | [📥 Releases](https://github.com/zzhjim02/CathayShelf/releases/latest) · [📦 网盘 v0.5.8](https://pan.baidu.com/s/1jCpYJG3ftJownRcDnCpQRg?pwd=u7zq) |
 | ⑤ | 书太多了，想一秒搜到某句话 | **[🏛️ CathayHub](https://github.com/zzhjim02/CathayHub)** —— 索引 · 检索 · 阅读 · 摘录 | [📦 仓库页](https://github.com/zzhjim02/CathayHub) |
 
@@ -45,7 +45,7 @@
 | 想把字「印」回 PDF（做成双层） | [📑 CathayRestore](https://github.com/zzhjim02/CathayRestore) —— 图还是原图，底下多一层字 | [📥 Releases](https://github.com/zzhjim02/CathayRestore/releases/latest) · [📦 网盘 v1.0.0](https://pan.baidu.com/s/18lzLknW_NIwzvGSM8iN8NQ?pwd=2026) |
 | 想把 PDF 里的字**整批导出**成 TXT | [📤 CathayExtract](https://github.com/zzhjim02/CathayExtract) —— 文字层导出文本文件 | [📥 Releases](https://github.com/zzhjim02/CathayExtract/releases/latest) · [📦 网盘 v1.2.3](https://pan.baidu.com/s/18lzLknW_NIwzvGSM8iN8NQ?pwd=2026) |
 | 一堆 PDF 摆在面前，想知道各自是**横排还是竖排** | [🧭 CathayDir](https://github.com/zzhjim02/CathayDir) —— 每 10 页抽一页批量判，能存 CSV / 分三个柜 | [📥 Releases](https://github.com/zzhjim02/CathayDir/releases/latest) · [📦 网盘 v0.1.1](https://pan.baidu.com/s/1aU40yVsfcuvBp95bjqbDIg?pwd=2026) |
-| 手头是**满文文献 / 满汉合璧档案** | [🧪 CathayOCR 满文专版](https://github.com/zzhjim02/CathayOCR-ManChu)（**测试版 v0.3.0**）—— 基于 HKUST manchu.ai 的 Manchu OCR Lite 引擎，出满文原文、穆麟德转写与双层 PDF，可混排识别汉文/英文 | [📥 Releases](https://github.com/zzhjim02/CathayOCR-ManChu/releases/tag/v0.3.0) · [📦 网盘](https://pan.baidu.com/s/1XDGer1m68hu3I7qHtLeRHA?pwd=9kzm)（提取码 `9kzm`） |
+| 手头是**满文文献 / 满汉合璧档案** | **Pro v1.4.1**（功能全面）或 [🧪 满文专版](https://github.com/zzhjim02/CathayOCR-ManChu)（保留满文核心功能）；二者均支持 V6 语言与满文混合识别 | Pro（链接待补） · [📥 满文专版](https://github.com/zzhjim02/CathayOCR-ManChu/releases/tag/v0.3.0) |
 
 <a id="manchu"></a>
 
@@ -79,7 +79,7 @@
 
 > 📥 **两条路都能下**：各软件自己的 **Releases 页面**（旧版本都在那儿），以及**百度网盘**（密码 `2026`）—— 最新版安装包在里面，**程序 + 数据库 + 源码打包在一起**：
 > [CathayShelf v0.5.8](https://pan.baidu.com/s/1jCpYJG3ftJownRcDnCpQRg?pwd=u7zq) · [CathayPDG v0.2.0](https://pan.baidu.com/s/1Il3JusvDwgK-4zpT_zyt6g?pwd=2026) · [CathayDir v0.1.1](https://pan.baidu.com/s/1aU40yVsfcuvBp95bjqbDIg?pwd=2026) · [CathayFinder v1.2.2](https://pan.baidu.com/s/1X52nnMLemhZ93S3m2AT9nA?pwd=2026) ·
-> [CathayOCR v1.3.5（Lite+Pro）](https://pan.baidu.com/s/11fTzJ5dDr35ZtarMWOOU0Q?pwd=2026) · [CathayRepair v1.0.0](https://pan.baidu.com/s/18lzLknW_NIwzvGSM8iN8NQ?pwd=2026) · [CathayRestore v1.0.0](https://pan.baidu.com/s/18lzLknW_NIwzvGSM8iN8NQ?pwd=2026) · [CathayExtract v1.2.3](https://pan.baidu.com/s/18lzLknW_NIwzvGSM8iN8NQ?pwd=2026)
+> [CathayOCR Lite v1.3.5](https://github.com/zzhjim02/CathayOCR/releases/tag/v1.3.5) · CathayOCR Pro v1.4.1（链接待补） · [CathayRepair v1.0.0](https://pan.baidu.com/s/18lzLknW_NIwzvGSM8iN8NQ?pwd=2026) · [CathayRestore v1.0.0](https://pan.baidu.com/s/18lzLknW_NIwzvGSM8iN8NQ?pwd=2026) · [CathayExtract v1.2.3](https://pan.baidu.com/s/18lzLknW_NIwzvGSM8iN8NQ?pwd=2026)
 
 ### [① 🔍 CathayFinder](https://github.com/zzhjim02/CathayFinder) —— 找书
 
@@ -154,8 +154,8 @@ GitHub 单文件上限 2 GB 放不下 → **数据库走网盘**（Releases 页�
 - 📚 **批量处理**：扔进去一整个文件夹，然后去泡茶
 - 🀄 **中文识别优化**：对竖排、繁体、古籍版面有专门处理
 - 📄 **输出可选**：能直接出双层 PDF，也能只出 TXT
-- ⚖️ 有 Pro（专业版）/ Lite（轻量版）等规格，按需选；当前版本：**v1.3.5 稳定版**（旧版 v1.2.4 仍可下载）
-- 🧪 **满文 / 满汉合璧档案**请看 [满文专版（测试版）](#manchu)（本页「卡在哪一步」一节有说明和下载）
+- ⚖️ **Lite 轻量版保持 v1.3.5**，是最新发行版；**Pro 专业版 v1.4.1 取代 Pro v1.3.5**，新增 VL1.8 与满文识别等专业功能（这些更新不适用于 Lite）
+- 🧪 **满文 / 满汉合璧档案**选 **Pro v1.4.1**（功能全面）或 [满文专版（测试版）](#manchu)（保留满文核心功能）；二者均支持 V6 语言与满文混合识别
 
 <details>
 <summary>⚠️ 体积较大，可能要走网盘</summary>
@@ -322,7 +322,7 @@ OCR 引擎本身就很大，个别版本 GitHub 放不下 —— Releases 页面
 | 还没有书，不知道去哪儿找 | ⭐ [CathayFinder](https://github.com/zzhjim02/CathayFinder) |
 | 有书，但是压缩包 / `.pdg` 打不开 | ⭐ [CathayPDG](https://github.com/zzhjim02/CathayPDG) |
 | 能打开，但翻开是影印图片，**字复制不出来** | ⭐ [CathayOCR](https://github.com/zzhjim02/CathayOCR)（**这一步不补上，后面几步都使不上**） |
-| 书是**满文 / 满汉合璧**档案 | 🧪 [CathayOCR 满文专版](https://github.com/zzhjim02/CathayOCR-ManChu)（**测试版**，仅供研究试用） |
+| 书是**满文 / 满汉合璧**档案 | CathayOCR Pro v1.4.1（功能全面，链接待补）或 🧪 [满文专版](https://github.com/zzhjim02/CathayOCR-ManChu)（核心功能）；均支持 V6 语言与满文混合识别 |
 | 能复制文字了，书太多要整理归档 | ⭐ [CathayShelf](https://github.com/zzhjim02/CathayShelf) |
 | 都整理好了，想一秒搜到某句话 | ⭐ [CathayHub](https://github.com/zzhjim02/CathayHub) |
 
