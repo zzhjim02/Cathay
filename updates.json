@@ -56,12 +56,12 @@
       "gitee_url": "https://gitee.com/zzhjim/CathayFinder"
     },
     "pdg": {
-      "latest": "0.2.1",
+      "latest": "0.2.7",
       "enabled": true,
       "update_type": "feature",
       "skip_harm": "",
       "releases_url": "https://github.com/zzhjim02/CathayPDG/releases/latest",
-      "download_url": "",
+      "download_url": "https://pan.baidu.com/s/1SjuMKTNBooXv25A9ymghcw?pwd=j9qe",
       "gitee_url": "https://gitee.com/zzhjim/CathayPDG"
     },
     "ocr": {

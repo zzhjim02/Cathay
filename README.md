@@ -32,7 +32,7 @@
 | 顺序 | 我现在的情况 | 用这个 | 下载 |
 |:--:|---|---|:--:|
 | ① | 想找一本书，不知道去哪儿下 | **[🔍 CathayFinder](https://github.com/zzhjim02/CathayFinder)** —— 11 个渠道一起搜 | [📥 Releases](https://github.com/zzhjim02/CathayFinder/releases/latest) |
-| ② | 下下来是压缩包 / 一堆 `.pdg`，打不开 | **[🧩 CathayPDG](https://github.com/zzhjim02/CathayPDG)** —— 超星读秀压缩包转 PDF | [📥 Releases](https://github.com/zzhjim02/CathayPDG/releases/latest) · 📦 网盘 v0.2.1（链接待补） |
+| ② | 下下来是压缩包 / 一堆 `.pdg`，打不开 | **[🧩 CathayPDG](https://github.com/zzhjim02/CathayPDG)** —— 超星读秀压缩包转 PDF | [📥 Releases](https://github.com/zzhjim02/CathayPDG/releases/latest) · [📦 网盘 v0.2.7](https://pan.baidu.com/s/1SjuMKTNBooXv25A9ymghcw?pwd=j9qe) |
 | ③ | 翻开是一页页**影印图片**，字选不中、复制不出来 | **[🔤 CathayOCR](https://github.com/zzhjim02/CathayOCR)** —— 让电脑看图认字 | [📥 Lite v1.3.5](https://github.com/zzhjim02/CathayOCR/releases/tag/v1.3.5) · [Pro v1.4.1](https://pan.baidu.com/s/1n1f9iqSq4KmpYDnLSLlTew?pwd=d17e) |
 | ④ | 书攒了几百本，文件名乱、摆放乱 | **[📚 CathayShelf](https://github.com/zzhjim02/CathayShelf)** —— 批量建档归位、规范命名 | [📥 Releases](https://github.com/zzhjim02/CathayShelf/releases/latest) · [📦 网盘 v0.5.8](https://pan.baidu.com/s/1jCpYJG3ftJownRcDnCpQRg?pwd=u7zq) |
 | ⑤ | 书太多了，想一秒搜到某句话 | **[🏛️ CathayHub](https://github.com/zzhjim02/CathayHub)** —— 索引 · 检索 · 阅读 · 摘录 | [📦 仓库页](https://github.com/zzhjim02/CathayHub) |
@@ -78,7 +78,7 @@
 ## ⭐ 主力软件（五个）
 
 > 📥 **两条路都能下**：各软件自己的 **Releases 页面**（旧版本都在那儿），以及**百度网盘**（密码 `2026`）—— 最新版安装包在里面，**程序 + 数据库 + 源码打包在一起**：
-> [CathayShelf v0.5.8](https://pan.baidu.com/s/1jCpYJG3ftJownRcDnCpQRg?pwd=u7zq) · CathayPDG v0.2.1（链接待补） · [CathayDir v0.1.1](https://pan.baidu.com/s/1aU40yVsfcuvBp95bjqbDIg?pwd=2026) · [CathayFinder v1.2.4](https://pan.baidu.com/s/1PHDyGQthsp8iJozRKYMB9w?pwd=btiw) ·
+> [CathayShelf v0.5.8](https://pan.baidu.com/s/1jCpYJG3ftJownRcDnCpQRg?pwd=u7zq) · [CathayPDG v0.2.7](https://pan.baidu.com/s/1SjuMKTNBooXv25A9ymghcw?pwd=j9qe) · [CathayDir v0.1.1](https://pan.baidu.com/s/1aU40yVsfcuvBp95bjqbDIg?pwd=2026) · [CathayFinder v1.2.4](https://pan.baidu.com/s/1PHDyGQthsp8iJozRKYMB9w?pwd=btiw) ·
 > [CathayOCR Lite v1.3.5](https://github.com/zzhjim02/CathayOCR/releases/tag/v1.3.5) · CathayOCR [Pro v1.4.1](https://pan.baidu.com/s/1n1f9iqSq4KmpYDnLSLlTew?pwd=d17e) · [CathayRepair v1.0.0](https://pan.baidu.com/s/18lzLknW_NIwzvGSM8iN8NQ?pwd=2026) · [CathayRestore v1.0.0](https://pan.baidu.com/s/18lzLknW_NIwzvGSM8iN8NQ?pwd=2026) · [CathayExtract v1.2.3](https://pan.baidu.com/s/18lzLknW_NIwzvGSM8iN8NQ?pwd=2026)
 
 ### [① 🔍 CathayFinder](https://github.com/zzhjim02/CathayFinder) —— 找书
